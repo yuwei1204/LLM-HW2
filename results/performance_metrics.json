@@ -1,0 +1,44 @@
+{
+  "相似度計算": {
+    "準確率(由AI評估)": {
+      "traditional": "50%",
+      "modern": "90%"
+    },
+    "處理時間(秒)": {
+      "traditional": 0.493,
+      "modern": 5.927
+    },
+    "成本(USD)": {
+      "traditional": 0,
+      "modern": "~0.02"
+    }
+  },
+  "文本分類": {
+    "準確率(AI評估)": {
+      "traditional": "25%",
+      "modern": "75%"
+    },
+    "處理時間(秒)": {
+      "traditional": 0.001,
+      "modern": 26.111
+    },
+    "支援類別數": {
+      "traditional": "有限",
+      "modern": "無限"
+    }
+  },
+  "自動摘要": {
+    "資訊保留度(由AI評分 1-5)": {
+      "traditional": 2,
+      "modern": 5
+    },
+    "語句通順度(由AI評分 1-5)": {
+      "traditional": 5,
+      "modern": 5
+    },
+    "長度控制": {
+      "traditional": "困難",
+      "modern": "容易"
+    }
+  }
+}
